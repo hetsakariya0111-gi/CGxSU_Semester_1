@@ -4,7 +4,7 @@
 
 - a) WITH
 - b) HAVING
-- c) DECLARE
+- c) DECLARE 
 - d) DEFINE
 
 **Answer: a) WITH**
